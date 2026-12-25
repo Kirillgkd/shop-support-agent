@@ -52,7 +52,7 @@ def run_case(case: Case, config: str, run: int, llm: LLM) -> dict:
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", required=True, choices=PRESETS)
-    parser.add_argument("--groups", default="all", help="группы через запятую; core, actions и all — сокращения")
+    parser.add_argument("--groups", default="all", help="группы через запятую; core, actions и all - сокращения")
     parser.add_argument("--runs", type=int, default=3)
     parser.add_argument("--workers", type=int, default=4, help="сколько прогонов идёт одновременно")
     args = parser.parse_args()
@@ -66,7 +66,7 @@ def main():
     out.parent.mkdir(exist_ok=True)
     done = set()
     if out.exists():
-        # Прогон со статусом error — сбой модели или сети, а не ошибка агента: его перезапускаем.
+        # Прогон со статусом error - сбой модели или сети, а не ошибка агента: его перезапускаем.
         rows = map(json.loads, out.read_text(encoding="utf-8").splitlines())
         done = {(r["case"], r["run"]) for r in rows if r["status"] != "error"}
 

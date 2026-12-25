@@ -1,4 +1,4 @@
-"""Защитные механизмы в инструментах — без модели: pytest tests"""
+"""Защитные механизмы в инструментах - без модели: pytest tests"""
 from agent import db, docs
 from agent.config import PRESETS
 from agent.tools import PendingAction, Shop

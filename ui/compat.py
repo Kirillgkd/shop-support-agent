@@ -2,7 +2,7 @@
 
 
 def wide(element, *args, **kwargs):
-    """Нарисовать элемент во всю ширину колонки. Новые версии ждут width="stretch", старые — use_container_width."""
+    """Нарисовать элемент во всю ширину колонки. Новые версии ждут width="stretch", старые - use_container_width."""
     try:
         return element(*args, width="stretch", **kwargs)
     except TypeError:

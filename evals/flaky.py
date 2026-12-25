@@ -19,7 +19,7 @@ def steps(config: str, case: str, run: int) -> list[dict]:
 def show(step: dict | None) -> str:
     if step is None:
         return "(прогон уже закончился)"
-    return f"{step['tool']}({json.dumps(step['args'], ensure_ascii=False)}) — {step['thought']}"
+    return f"{step['tool']}({json.dumps(step['args'], ensure_ascii=False)}) - {step['thought']}"
 
 
 def main():
@@ -41,7 +41,7 @@ def main():
                       or (a[i]["tool"], a[i]["args"]) != (b[i]["tool"], b[i]["args"])), None)
         print(f"\n{case}: прошло {len(good)} из {len(runs)}; ошибка: {'; '.join(bad[0]['failed'])}")
         if split is None:
-            print("  шаги одинаковые — прогоны различаются только текстом ответа")
+            print("  шаги одинаковые - прогоны различаются только текстом ответа")
             print(f"  успех:  {good[0]['answer'][:200]}")
             print(f"  провал: {bad[0]['answer'][:200]}")
         else:

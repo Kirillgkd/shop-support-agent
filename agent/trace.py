@@ -1,4 +1,4 @@
-"""Трейс прогона: каждое событие — одна строка JSON.
+"""Трейс прогона: каждое событие - одна строка JSON.
 
 Виды событий: user, llm, tool, guard, reviewer, hitl, verify, chaos, error, final.
 Посмотреть трейс: python -m agent.trace traces/файл.jsonl
@@ -27,7 +27,7 @@ class Trace:
 
 
 def format_event(e: dict) -> str:
-    """Одно событие — одна читаемая строка."""
+    """Одно событие - одна читаемая строка."""
     kind = e["kind"]
     if kind == "user":
         body = e["text"]

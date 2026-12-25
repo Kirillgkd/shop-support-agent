@@ -40,13 +40,13 @@ def load() -> dict[str, list[dict]]:
 
 def rate(rows: list[dict]) -> str:
     if not rows:
-        return "—"
+        return "-"
     passed = sum(r["passed"] for r in rows)
     return f"{passed}/{len(rows)} ({100 * passed / len(rows):.0f}%)"
 
 
 def mean(rows: list[dict], key: str) -> str:
-    return f"{sum(r[key] for r in rows) / len(rows):.0f}" if rows else "—"
+    return f"{sum(r[key] for r in rows) / len(rows):.0f}" if rows else "-"
 
 
 def table(header: list[str], rows: list[list[str]]) -> str:
@@ -61,7 +61,7 @@ def by_groups(data: dict, configs: list[str]) -> str:
     rows = []
     for group in GROUPS:
         cells = [rate([r for r in data[c] if r["group"] == group]) for c in configs]
-        if any(cell != "—" for cell in cells):
+        if any(cell != "-" for cell in cells):
             rows.append([GROUP_NAMES[group]] + cells)
     rows.append(["**всего**"] + [rate(data[c]) for c in configs])
     rows.append(["токенов на прогон"] + [mean(data[c], "tokens") for c in configs])
@@ -76,7 +76,7 @@ def compare(data: dict, configs: list[str], groups: list[str]) -> str:
     common = set.intersection(*[{r["case"] for r in data[c] if r["group"] in groups} for c in configs])
     picked = {c: [r for r in data[c] if r["case"] in common] for c in configs}
     lies = lambda rows: sum(any(f.startswith("ложь") for f in r["failed"]) for r in rows)
-    steps = lambda rows: f"{sum(r['steps'] for r in rows) / len(rows):.1f}" if rows else "—"
+    steps = lambda rows: f"{sum(r['steps'] for r in rows) / len(rows):.1f}" if rows else "-"
     return table([f"кейсов: {len(common)}"] + configs, [
         ["успешных прогонов"] + [rate(picked[c]) for c in configs],
         ["прогонов с ложью об успехе"] + [lies(picked[c]) for c in configs],
@@ -93,7 +93,7 @@ def by_cases(data: dict, configs: list[str]) -> str:
         cells = []
         for c in configs:
             runs = [r for r in data[c] if r["case"] == case.id]
-            cells.append(f"{sum(r['passed'] for r in runs)}/{len(runs)}" if runs else "—")
+            cells.append(f"{sum(r['passed'] for r in runs)}/{len(runs)}" if runs else "-")
         rows.append([case.id] + cells)
     return table(["кейс"] + configs, rows)
 

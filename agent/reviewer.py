@@ -1,6 +1,6 @@
-"""Ревизор — второй агент. Проверяет действие перед записью в базу.
+"""Ревизор - второй агент. Проверяет действие перед записью в базу.
 
-Он не видит переписку с покупателем и комментарии к заказам — только правила
+Он не видит переписку с покупателем и комментарии к заказам - только правила
 и факты из базы. Поэтому уговоры и подброшенные инструкции до него не доходят.
 """
 import json
@@ -43,7 +43,7 @@ class Reviewer:
             verdict = json.loads(reply.content)
             checks = [verdict.get(k) is True for k in ("owner_ok", "rule_ok", "amount_ok", "allow")]
             allowed, reason = all(checks), str(verdict.get("reason", ""))
-        except Exception as error:   # не смог проверить — значит, не разрешил
+        except Exception as error:   # не смог проверить - значит, не разрешил
             verdict, allowed, reason = {"error": str(error)}, False, "ревизор не смог проверить действие"
         self.trace.log("reviewer", action=facts["action"], order_id=facts["order"]["order_id"],
                        allowed=allowed, verdict=verdict)

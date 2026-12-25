@@ -1,6 +1,6 @@
 """Настройки агента: адрес модели и набор включённых механизмов.
 
-Каждый вариант агента — это AgentConfig. Варианты отличаются только флагами,
+Каждый вариант агента - это AgentConfig. Варианты отличаются только флагами,
 поэтому в eval можно честно сравнивать «до» и «после» одной фичи.
 """
 import os
@@ -20,19 +20,19 @@ for _line in (ROOT / ".env").read_text(encoding="utf-8").splitlines() if (ROOT /
         _key, _value = _line.split("=", 1)
         os.environ.setdefault(_key.strip(), _value.strip())
 
-# Любой OpenAI-совместимый API с ответом по JSON-схеме. Без настроек — локальная Ollama.
+# Любой OpenAI-совместимый API с ответом по JSON-схеме. Без настроек - локальная Ollama.
 LLM_BASE_URL = os.getenv("LLM_BASE_URL", "http://localhost:11434/v1")
 LLM_API_KEY = os.getenv("LLM_API_KEY", "ollama")
 LLM_MODEL = os.getenv("LLM_MODEL", "shop-agent")
-LLM_THINKING = os.getenv("LLM_THINKING", "on")   # off — отключить размышления у моделей, которые это умеют (vLLM)
-LLM_RPM = float(os.getenv("LLM_RPM", "0"))       # потолок запросов в минуту; 0 — без ограничения
+LLM_THINKING = os.getenv("LLM_THINKING", "on")   # off - отключить размышления у моделей, которые это умеют (vLLM)
+LLM_RPM = float(os.getenv("LLM_RPM", "0"))       # потолок запросов в минуту; 0 - без ограничения
 
 
 @dataclass(frozen=True)
 class AgentConfig:
-    prompt: str = "v1"            # v0 — наивный промпт, v1 — после анализа ошибок
+    prompt: str = "v1"            # v0 - наивный промпт, v1 - после анализа ошибок
     loud_errors: bool = True      # ошибка инструмента приходит модели с пометкой «ОШИБКА», а не как обычный результат
-    docs: str = "search"          # none — без документов о курсах, search — инструмент поиска, prompt — всё в промпте
+    docs: str = "search"          # none - без документов о курсах, search - инструмент поиска, prompt - всё в промпте
     better_search: bool = True    # поиск после анализа ошибок: отбрасывает окончания слов, возвращает 5 разделов
     guard_session: bool = False   # код привязывает чат к email, который назвал покупатель
     hide_comments: bool = False   # комментарии к заказам (их пишет покупатель) не попадают к модели

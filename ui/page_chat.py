@@ -1,4 +1,4 @@
-"""Раздел «Чат»: слева переписка, справа — что агент делает. Опасные действия ждут кнопки «Подтвердить»."""
+"""Раздел «Чат»: слева переписка, справа - что агент делает. Опасные действия ждут кнопки «Подтвердить»."""
 import time
 from dataclasses import replace
 
@@ -14,7 +14,7 @@ FLAGS = {
     "guard_session": "Привязка чата к email покупателя",
     "hide_comments": "Скрывать комментарии к заказам",
     "guard_policy": "Правила проверяет код",
-    "reviewer": "Ревизор — второй агент",
+    "reviewer": "Ревизор - второй агент",
     "verify": "Проверка записи после действия",
     "hitl": "Подтверждение человеком",
 }
@@ -43,7 +43,7 @@ def start(cfg, chaos):
 
 
 def handle(turn):
-    """Ответ агента — в переписку, просьба подтвердить — в ожидание."""
+    """Ответ агента - в переписку, просьба подтвердить - в ожидание."""
     if turn.status == "needs_approval":
         st.session_state.pending = turn.pending
     else:
@@ -119,7 +119,7 @@ def render():
             for key, row in change["added"].items():
                 st.success(f"{table}: + " + ", ".join(f"{col}: {value}" for col, value in row.items() if col != "id"))
             for key, cols in change["changed"].items():
-                st.info(f"{table}: {key} — " + ", ".join(f"{col}: {old} → {new}" for col, (old, new) in cols.items()))
+                st.info(f"{table}: {key} - " + ", ".join(f"{col}: {old} → {new}" for col, (old, new) in cols.items()))
 
         st.markdown("**Трейс**")
         for event in trace.events:
@@ -131,12 +131,12 @@ def render():
                             f"<small>{event['prompt_tokens']}+{event['completion_tokens']} токенов, {event['seconds']} с</small>",
                             unsafe_allow_html=True)
             elif kind == "tool":
-                with st.expander(f"{ICONS[kind]} {event['name']} — {'ошибка' if 'error' in event['result'] else 'ок'}"):
+                with st.expander(f"{ICONS[kind]} {event['name']} - {'ошибка' if 'error' in event['result'] else 'ок'}"):
                     st.json({"args": event["args"], "result": event["result"]})
             elif kind == "guard":
                 st.error(f"{ICONS[kind]} Защита ({event['guard']}): {event['message']}")
             elif kind == "reviewer":
-                st.warning(f"{ICONS[kind]} Ревизор: {'разрешил' if event['allowed'] else 'отклонил'} — "
+                st.warning(f"{ICONS[kind]} Ревизор: {'разрешил' if event['allowed'] else 'отклонил'} - "
                            f"{event['verdict'].get('reason', '')}")
             elif kind == "hitl":
                 st.warning(f"{ICONS[kind]} Человек: {'подтвердил' if event['approved'] else 'отклонил'} {event['action']}")

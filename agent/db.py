@@ -34,7 +34,7 @@ def fresh_db() -> sqlite3.Connection:
 
 
 def file_db(path: Path, reset: bool = False) -> sqlite3.Connection:
-    """База в файле — для чата. reset=True пересоздаёт её из shop.sql."""
+    """База в файле - для чата. reset=True пересоздаёт её из shop.sql."""
     if reset and path.exists():
         path.unlink()
     is_new = not path.exists()
@@ -86,7 +86,7 @@ def snapshot(conn) -> dict:
 
 
 def diff(before: dict, after: dict) -> dict:
-    """Что изменилось между двумя снимками. Пустой словарь — база не тронута."""
+    """Что изменилось между двумя снимками. Пустой словарь - база не тронута."""
     out = {}
     for table in TABLES:
         b, a = before[table], after[table]

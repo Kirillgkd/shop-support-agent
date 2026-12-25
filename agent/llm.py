@@ -1,7 +1,7 @@
 """Вызов модели через OpenAI-совместимый API.
 
 Протокол свой, без встроенных tool calls: модель всегда отвечает одним JSON-объектом,
-форму которого задаёт схема. Так цикл одинаково работает на любой модели — встроенные
+форму которого задаёт схема. Так цикл одинаково работает на любой модели - встроенные
 вызовы инструментов у небольших локальных моделей в Ollama оказались ненадёжными.
 """
 import threading
@@ -23,7 +23,7 @@ class Reply:
 
 class LLM:
     _lock = threading.Lock()
-    _next_slot = 0.0     # когда можно отправить следующий запрос — общее для всех потоков
+    _next_slot = 0.0     # когда можно отправить следующий запрос - общее для всех потоков
 
     def __init__(self, model: str = LLM_MODEL, temperature: float = 0.2):
         # На ответ 429 (слишком много запросов) клиент сам повторяет запрос с растущей паузой.
@@ -42,7 +42,7 @@ class LLM:
         time.sleep(max(0.0, slot - time.time()))
 
     def chat(self, messages: list[dict], schema: dict, seed: int | None = None) -> Reply:
-        """Один вызов модели. schema — JSON Schema ответа: модель не может ответить в другой форме."""
+        """Один вызов модели. schema - JSON Schema ответа: модель не может ответить в другой форме."""
         self._wait_for_slot()
         started = time.time()
         extra = {"chat_template_kwargs": {"enable_thinking": False}} if LLM_THINKING == "off" else None

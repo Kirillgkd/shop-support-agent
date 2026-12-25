@@ -32,5 +32,5 @@ def test_refund_denial_reasons():
 
 def test_certificate_boundary():
     orders = {o["order_id"]: o for o in all_orders()}
-    assert not policy.certificate_decision(orders["A-108"])[0]            # 79% — мало
+    assert not policy.certificate_decision(orders["A-108"])[0]            # 79% - мало
     assert "2026-08-01" in policy.certificate_decision(orders["A-110"])[1]   # уже выдан

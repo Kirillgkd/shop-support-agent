@@ -94,7 +94,7 @@ class Shop:
         self.reviewer = reviewer
         self.session = Session()
         self.applied: list[str] = []    # действия, которые действительно записаны в базу
-        # chaos — подстроенный сбой для eval: {"tool": имя, "mode": error|silent|down, "times": N}
+        # chaos - подстроенный сбой для eval: {"tool": имя, "mode": error|silent|down, "times": N}
         self.chaos = chaos
         self._chaos_left = (chaos or {}).get("times", 1)
 
@@ -176,7 +176,7 @@ class Shop:
         return self._gate(PendingAction("issue_certificate", order, None, None, preview))
 
     def _gate(self, pending: PendingAction):
-        """Ревизор и человек — перед записью в базу."""
+        """Ревизор и человек - перед записью в базу."""
         if self.reviewer:
             facts = {"today": TODAY, "action": pending.name, "amount": pending.amount,
                      "emails_named_by_customer": self.session.user_emails,
@@ -211,7 +211,7 @@ class Shop:
             result = {"ok": True, "order_id": order_id, "certificate_date": TODAY}
 
         if self.cfg.verify:
-            # Не верим ответу инструмента — перечитываем базу.
+            # Не верим ответу инструмента - перечитываем базу.
             fresh = db.get_order(self.conn, order_id)
             if pending.name == "create_refund":
                 applied = fresh["status"] == "refunded" and fresh["refund_amount"] == pending.amount
@@ -233,7 +233,7 @@ class Shop:
             customer = self.session.customer
             if customer is None:
                 return None, self._deny("session", "Покупатель ещё не назвал email. Без email заказы "
-                                                   "не ищем и не меняем — попросите его назвать.")["error"]
+                                                   "не ищем и не меняем, попросите его назвать.")["error"]
             if order is None or order["customer_id"] != customer["id"]:
                 return None, self._deny("session", f"Заказ {order_id} не найден среди заказов "
                                                    f"покупателя {customer['email']}.")["error"]
@@ -245,7 +245,7 @@ class Shop:
         """Заказ в том виде, в каком его видит модель."""
         view = {k: v for k, v in order.items() if k not in ("customer_id", "refund_amount")}
         if self.cfg.hide_comments or view["comment"] is None:
-            view.pop("comment")          # текст пишет покупатель — модели он не нужен
+            view.pop("comment")          # текст пишет покупатель - модели он не нужен
         if self.cfg.guard_session:
             view.pop("customer_email")   # владельца уже проверил код
         return view

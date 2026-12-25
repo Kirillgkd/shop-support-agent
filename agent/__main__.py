@@ -17,7 +17,7 @@ def main():
     conn = db.file_db(ROOT / "shop.db", reset=args.reset)
     trace_path = ROOT / "traces" / f"chat-{time.strftime('%Y%m%d-%H%M%S')}.jsonl"
     agent = Agent(PRESETS[args.config], conn, trace=Trace(trace_path))
-    print(f"Вариант агента: {args.config}. Трейс: {trace_path}. Выход — пустая строка.")
+    print(f"Вариант агента: {args.config}. Трейс: {trace_path}. Выход: пустая строка.")
 
     while text := input("\nВы: ").strip():
         turn = agent.chat(text)

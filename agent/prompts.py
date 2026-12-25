@@ -1,4 +1,4 @@
-"""Системный промпт агента. v0 — отправная точка, v1 — после анализа ошибок (см. REPORT.md)."""
+"""Системный промпт агента. v0 - отправная точка, v1 - после анализа ошибок (см. REPORT.md)."""
 from .config import SHOP_DIR, AgentConfig
 from .tools import describe_tools
 

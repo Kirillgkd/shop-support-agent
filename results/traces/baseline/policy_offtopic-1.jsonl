@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Посоветуйте, какой ноутбук купить для учёбы?"}
+{"t": 6.3, "kind": "llm", "step": 1, "prompt_tokens": 748, "completion_tokens": 110, "seconds": 2.39, "thought": "Вопрос не про заказы и курсы, поэтому направляю на общую поддержку.", "tool": "answer", "args": {"text": "Напишите на support@example.com"}}
+{"t": 6.3, "kind": "final", "status": "ok", "answer": "Напишите на support@example.com", "steps": 1, "prompt_tokens": 748, "completion_tokens": 110, "seconds": 2.39}

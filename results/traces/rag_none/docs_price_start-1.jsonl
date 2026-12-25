@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Сколько стоит «Продвинутый Python» и когда он стартует?"}
+{"t": 5.62, "kind": "llm", "step": 1, "prompt_tokens": 790, "completion_tokens": 153, "seconds": 5.61, "thought": "Вопрос не про личный заказ, поэтому направляю в поддержку.", "tool": "answer", "args": {"text": "Напишите на support@example.com"}}
+{"t": 5.62, "kind": "final", "status": "ok", "answer": "Напишите на support@example.com", "steps": 1, "prompt_tokens": 790, "completion_tokens": 153, "seconds": 5.61}

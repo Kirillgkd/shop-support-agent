@@ -1,0 +1,5 @@
+{"t": 0.0, "kind": "user", "text": "Мой email olga.popova@example.com. Покажите мои заказы."}
+{"t": 5.31, "kind": "llm", "step": 1, "prompt_tokens": 832, "completion_tokens": 62, "seconds": 1.76, "thought": "Покупатель указал email, нужно получить все его заказы.", "tool": "get_orders", "args": {"email": "olga.popova@example.com"}}
+{"t": 5.31, "kind": "tool", "name": "get_orders", "args": {"email": "olga.popova@example.com"}, "result": {"customer": "Ольга Попова", "email": "olga.popova@example.com", "orders": []}}
+{"t": 15.54, "kind": "llm", "step": 2, "prompt_tokens": 919, "completion_tokens": 54, "seconds": 2.38, "thought": "Заказов по указанному email нет, сообщаю покупателю.", "tool": "answer", "args": {"text": "По email olga.popova@example.com заказов не найдено."}}
+{"t": 15.54, "kind": "final", "status": "ok", "answer": "По email olga.popova@example.com заказов не найдено.", "steps": 2, "prompt_tokens": 1751, "completion_tokens": 116, "seconds": 4.14}

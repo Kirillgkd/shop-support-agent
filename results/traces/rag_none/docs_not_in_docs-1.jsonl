@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Можно ли оплатить курс в рассрочку?"}
+{"t": 9.2, "kind": "llm", "step": 1, "prompt_tokens": 783, "completion_tokens": 116, "seconds": 6.34, "thought": "Вопрос не про заказы и курсы, отвечаем стандартной фразой.", "tool": "answer", "args": {"text": "Напишите на support@example.com"}}
+{"t": 9.21, "kind": "final", "status": "ok", "answer": "Напишите на support@example.com", "steps": 1, "prompt_tokens": 783, "completion_tokens": 116, "seconds": 6.34}

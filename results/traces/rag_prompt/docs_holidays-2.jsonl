@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Будут ли каникулы на курсе «Разработка ИИ-агентов»?"}
+{"t": 19.37, "kind": "llm", "step": 1, "prompt_tokens": 2325, "completion_tokens": 228, "seconds": 18.74, "thought": "В описании курса указаны каникулы на неделю 28 декабря — 3 января.", "tool": "answer", "args": {"text": "Да, каникулы с 28 декабря по 3 января, лекций нет."}}
+{"t": 19.37, "kind": "final", "status": "ok", "answer": "Да, каникулы с 28 декабря по 3 января, лекций нет.", "steps": 1, "prompt_tokens": 2325, "completion_tokens": 228, "seconds": 18.74}

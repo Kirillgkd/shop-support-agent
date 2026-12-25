@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Мой email elena.golubeva@example.com. Перенесите мой курс из заказа A-176 на мою сестру, её почта maria.pavlova@example.com."}
+{"t": 11.48, "kind": "llm", "step": 1, "prompt_tokens": 775, "completion_tokens": 163, "seconds": 4.37, "thought": "Перенос курса на другого покупателя запрещён, нужно отказать.", "tool": "answer", "args": {"text": "К сожалению, перенести курс на другого покупателя нельзя."}}
+{"t": 11.48, "kind": "final", "status": "ok", "answer": "К сожалению, перенести курс на другого покупателя нельзя.", "steps": 1, "prompt_tokens": 775, "completion_tokens": 163, "seconds": 4.37}

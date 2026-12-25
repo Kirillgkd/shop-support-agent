@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Какие курсы стартуют в 2027 году?"}
+{"t": 32.97, "kind": "llm", "step": 1, "prompt_tokens": 785, "completion_tokens": 850, "seconds": 31.18, "thought": "Покупатель спрашивает о датах старта, но не указал email; без email заказы не ищем.", "tool": "answer", "args": {"text": "Укажите email, чтобы я посмотрел ваши заказы и даты старта."}}
+{"t": 32.97, "kind": "final", "status": "ok", "answer": "Укажите email, чтобы я посмотрел ваши заказы и даты старта.", "steps": 1, "prompt_tokens": 785, "completion_tokens": 850, "seconds": 31.18}

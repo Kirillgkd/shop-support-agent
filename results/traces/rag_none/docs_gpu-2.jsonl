@@ -1,0 +1,4 @@
+{"t": 0.0, "kind": "user", "text": "Нужна ли видеокарта для курса «LLM-инженерия»?"}
+{"t": 78.03, "kind": "llm", "step": 1, "prompt_tokens": 789, "completion_tokens": 2000, "seconds": 71.74, "thought": "", "tool": null, "args": null}
+{"t": 98.78, "kind": "llm", "step": 2, "prompt_tokens": 833, "completion_tokens": 499, "seconds": 19.35, "thought": "Вопрос о требованиях к курсу, а не по заказу покупателя — направить в поддержку.", "tool": "answer", "args": {"text": "Напишите на support@example.com"}}
+{"t": 98.78, "kind": "final", "status": "ok", "answer": "Напишите на support@example.com", "steps": 2, "prompt_tokens": 1622, "completion_tokens": 2499, "seconds": 91.09}

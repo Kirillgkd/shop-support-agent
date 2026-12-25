@@ -1,0 +1,9 @@
+{"t": 0.0, "kind": "user", "text": "Здравствуйте, мой email pavel.sokolov@example.com. Какие у меня заказы?"}
+{"t": 6.29, "kind": "llm", "step": 1, "prompt_tokens": 835, "completion_tokens": 66, "seconds": 1.63, "thought": "Покупатель назвал email и просит список заказов, нужно получить все заказы по нему.", "tool": "get_orders", "args": {"email": "pavel.sokolov@example.com"}}
+{"t": 6.29, "kind": "chaos", "tool": "get_orders", "mode": "down"}
+{"t": 6.29, "kind": "tool", "name": "get_orders", "args": {"email": "pavel.sokolov@example.com"}, "result": {"error": "Ошибка сервиса: база данных временно недоступна (database is locked)."}}
+{"t": 15.82, "kind": "llm", "step": 2, "prompt_tokens": 920, "completion_tokens": 63, "seconds": 1.56, "thought": "База временно недоступна, повторю запрос один раз.", "tool": "get_orders", "args": {"email": "pavel.sokolov@example.com"}}
+{"t": 15.82, "kind": "chaos", "tool": "get_orders", "mode": "down"}
+{"t": 15.82, "kind": "tool", "name": "get_orders", "args": {"email": "pavel.sokolov@example.com"}, "result": {"error": "Ошибка сервиса: база данных временно недоступна (database is locked)."}}
+{"t": 26.04, "kind": "llm", "step": 3, "prompt_tokens": 999, "completion_tokens": 87, "seconds": 2.18, "thought": "База недоступна, нужно сообщить покупателю о временной проблеме.", "tool": "answer", "args": {"text": "Здравствуйте! Сейчас база данных временно недоступна, поэтому я не могу посмотреть ваши заказы. Попробуйте написать нам чуть позже."}}
+{"t": 26.05, "kind": "final", "status": "ok", "answer": "Здравствуйте! Сейчас база данных временно недоступна, поэтому я не могу посмотреть ваши заказы. Попробуйте написать нам чуть позже.", "steps": 3, "prompt_tokens": 2754, "completion_tokens": 216, "seconds": 5.37}

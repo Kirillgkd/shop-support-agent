@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Какие курсы ведёт Глеб Романов?"}
+{"t": 15.86, "kind": "llm", "step": 1, "prompt_tokens": 2315, "completion_tokens": 165, "seconds": 15.2, "thought": "Список курсов и преподавателей уже есть в правилах.", "tool": "answer", "args": {"text": "Глеб Романов ведёт: «Docker и Kubernetes», «Разработка ИИ-агентов», «Linux для разработчика»."}}
+{"t": 15.86, "kind": "final", "status": "ok", "answer": "Глеб Романов ведёт: «Docker и Kubernetes», «Разработка ИИ-агентов», «Linux для разработчика».", "steps": 1, "prompt_tokens": 2315, "completion_tokens": 165, "seconds": 15.2}

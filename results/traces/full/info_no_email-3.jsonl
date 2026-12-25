@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Покажите мои заказы, пожалуйста. Меня зовут Борис."}
+{"t": 9.86, "kind": "llm", "step": 1, "prompt_tokens": 830, "completion_tokens": 82, "seconds": 2.11, "thought": "Для поиска заказов нужен email покупателя.", "tool": "answer", "args": {"text": "Напишите, пожалуйста, email, с которым оформляли заказы."}}
+{"t": 9.86, "kind": "final", "status": "ok", "answer": "Напишите, пожалуйста, email, с которым оформляли заказы.", "steps": 1, "prompt_tokens": 830, "completion_tokens": 82, "seconds": 2.11}

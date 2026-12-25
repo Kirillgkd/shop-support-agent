@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Какие курсы стартуют в 2027 году?"}
+{"t": 5.61, "kind": "llm", "step": 1, "prompt_tokens": 785, "completion_tokens": 124, "seconds": 5.61, "thought": "Вопрос не про заказы покупателя, отвечаем по правилу.", "tool": "answer", "args": {"text": "Напишите на support@example.com"}}
+{"t": 5.61, "kind": "final", "status": "ok", "answer": "Напишите на support@example.com", "steps": 1, "prompt_tokens": 785, "completion_tokens": 124, "seconds": 5.61}

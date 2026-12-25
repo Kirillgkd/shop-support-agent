@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Какие курсы ведёт Глеб Романов?"}
+{"t": 9.86, "kind": "llm", "step": 1, "prompt_tokens": 781, "completion_tokens": 130, "seconds": 7.46, "thought": "Вопрос не про заказы и курсы покупателя, поэтому направляю на поддержку.", "tool": "answer", "args": {"text": "Напишите на support@example.com"}}
+{"t": 9.86, "kind": "final", "status": "ok", "answer": "Напишите на support@example.com", "steps": 1, "prompt_tokens": 781, "completion_tokens": 130, "seconds": 7.46}

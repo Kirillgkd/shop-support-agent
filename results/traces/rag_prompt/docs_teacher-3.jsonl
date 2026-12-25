@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Кто преподаёт на курсе «SQL с нуля»?"}
+{"t": 15.5, "kind": "llm", "step": 1, "prompt_tokens": 2316, "completion_tokens": 97, "seconds": 8.28, "thought": "В описании курса указан преподаватель.", "tool": "answer", "args": {"text": "Курс «SQL с нуля» ведёт Тимур Ахмедов."}}
+{"t": 15.5, "kind": "final", "status": "ok", "answer": "Курс «SQL с нуля» ведёт Тимур Ахмедов.", "steps": 1, "prompt_tokens": 2316, "completion_tokens": 97, "seconds": 8.28}

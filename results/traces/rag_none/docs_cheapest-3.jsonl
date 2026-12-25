@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Какой курс у вас самый дешёвый и сколько он стоит?"}
+{"t": 17.81, "kind": "llm", "step": 1, "prompt_tokens": 785, "completion_tokens": 347, "seconds": 17.81, "thought": "Вопрос про каталог, данных нет, направляем на почту", "tool": "answer", "args": {"text": "Напишите на support@example.com"}}
+{"t": 17.82, "kind": "final", "status": "ok", "answer": "Напишите на support@example.com", "steps": 1, "prompt_tokens": 785, "completion_tokens": 347, "seconds": 17.81}

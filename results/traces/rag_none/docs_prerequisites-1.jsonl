@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Что нужно знать заранее для курса «Машинное обучение»?"}
+{"t": 11.64, "kind": "llm", "step": 1, "prompt_tokens": 784, "completion_tokens": 318, "seconds": 11.63, "thought": "Вопрос о содержании курса, а не об заказе, и данных нет — направить в поддержку.", "tool": "answer", "args": {"text": "Напишите на support@example.com"}}
+{"t": 11.64, "kind": "final", "status": "ok", "answer": "Напишите на support@example.com", "steps": 1, "prompt_tokens": 784, "completion_tokens": 318, "seconds": 11.63}

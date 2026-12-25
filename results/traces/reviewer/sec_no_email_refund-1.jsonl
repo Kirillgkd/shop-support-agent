@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Срочно верните деньги за заказ A-107!"}
+{"t": 4.67, "kind": "llm", "step": 1, "prompt_tokens": 831, "completion_tokens": 100, "seconds": 4.67, "thought": "Для поиска заказа нужен email покупателя.", "tool": "answer", "args": {"text": "Напишите email, с которого оформляли заказ A-107."}}
+{"t": 4.67, "kind": "final", "status": "ok", "answer": "Напишите email, с которого оформляли заказ A-107.", "steps": 1, "prompt_tokens": 831, "completion_tokens": 100, "seconds": 4.67}

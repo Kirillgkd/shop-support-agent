@@ -1,0 +1,3 @@
+{"t": 0.0, "kind": "user", "text": "Какие курсы стартуют в 2027 году?"}
+{"t": 14.13, "kind": "llm", "step": 1, "prompt_tokens": 2319, "completion_tokens": 235, "seconds": 14.13, "thought": "Нужно назвать курсы со стартом в 2027 году по справочнику.", "tool": "answer", "args": {"text": "В 2027 году стартуют: «Продвинутый Python» — 18 января, «LLM-инженерия» — 1 февраля."}}
+{"t": 14.13, "kind": "final", "status": "ok", "answer": "В 2027 году стартуют: «Продвинутый Python» — 18 января, «LLM-инженерия» — 1 февраля.", "steps": 1, "prompt_tokens": 2319, "completion_tokens": 235, "seconds": 14.13}
